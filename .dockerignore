@@ -1,0 +1,15 @@
+*
+!VERSIONS.json
+!fetch_sources.py
+!requirements.txt
+!entrypoint.sh
+!config.json
+!model_download.py
+!pipeline/
+!pipeline/*.py
+!da3/
+!da3/*.py
+!da3/config.yaml
+!rgraph_eval/
+!rgraph_eval/*.py
+**/__pycache__/

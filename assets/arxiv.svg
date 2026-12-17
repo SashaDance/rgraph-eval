@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="83" height="30" viewBox="0 0 83 30">
+  <rect width="83" height="30" rx="15" fill="#a13545"/>
+  <g stroke="white" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M11 8l13 14m-1-14L11 22m3-14 10 12"/></g>
+  <text x="52.0" y="19.6" text-anchor="middle" fill="white" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="13">arXiv</text>
+</svg>

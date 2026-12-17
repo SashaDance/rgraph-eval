@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="83" height="30" viewBox="0 0 83 30">
+  <rect width="83" height="30" rx="15" fill="#33273f"/>
+  <g stroke="white" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m13 10-5 5 5 5m9-10 5 5-5 5m-2-13-5 16"/></g>
+  <text x="52.0" y="19.6" text-anchor="middle" fill="white" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="13">Code</text>
+</svg>

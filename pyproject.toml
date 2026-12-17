@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rgraph-eval"
+version = "0.1.0"
+description = "Reference-based evaluation of task-grounded robot video graphs"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.24", "Pillow>=9.1", "scipy>=1.9"]
+
+[project.optional-dependencies]
+match = ["torch>=2.6", "transformers>=4.49,<6"]
+test = ["pytest>=7", "requests>=2.32", "opencv-python-headless<4.12"]
+
+[project.scripts]
+rgraph-eval = "rgraph_eval.cli:main"
+
+[tool.setuptools]
+packages = ["rgraph_eval"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
